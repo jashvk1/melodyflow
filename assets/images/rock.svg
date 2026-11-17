@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+    <defs>
+      <linearGradient id="rockGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#140707"/>
+        <stop offset="50%" stop-color="#450a0a"/>
+        <stop offset="100%" stop-color="#1c1917"/>
+      </linearGradient>
+    </defs>
+    <rect width="400" height="300" fill="url(#rockGrad)"/>
+    <!-- Spotlight -->
+    <circle cx="200" cy="120" r="110" fill="#f97316" opacity="0.25" filter="blur(20px)"/>
+    <!-- Guitarist silhouette -->
+    <circle cx="190" cy="90" r="22" fill="#0a0505"/>
+    <path d="M170,120 L215,120 L230,220 L160,220 Z" fill="#0a0505"/>
+    <path d="M140,160 L260,110 L270,120 L150,180 Z" fill="#0a0505"/>
+    <polygon points="170,140 210,140 220,190 160,190" fill="#0a0505"/>
+  </svg>

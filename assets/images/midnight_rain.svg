@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="100%" height="100%">
+    <defs>
+      <linearGradient id="solitudeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#0a0a14"/>
+        <stop offset="70%" stop-color="#141829"/>
+        <stop offset="100%" stop-color="#0f111a"/>
+      </linearGradient>
+    </defs>
+    <rect width="300" height="300" fill="url(#solitudeGrad)"/>
+    <circle cx="150" cy="90" r="30" fill="#f1f5f9" opacity="0.85"/>
+    <!-- Fog & mountains -->
+    <polygon points="30,230 150,140 270,230" fill="#0b0e17"/>
+    <polygon points="100,240 210,160 300,240" fill="#181d2d"/>
+    <text x="150" y="270" fill="#94a3b8" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="4" text-anchor="middle">SOLITUDE</text>
+    <text x="150" y="285" fill="#475569" font-family="sans-serif" font-size="8" letter-spacing="2" text-anchor="middle">NOCTURNAL ECHO</text>
+  </svg>

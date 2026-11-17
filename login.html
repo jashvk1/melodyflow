@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#130e0c">
+  <title>Sign in — MelodyFlow</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/login.css">
+  <script src="js/auth.js"></script>
+</head>
+<body class="auth-body">
+
+  <main class="auth-shell">
+
+    <!-- Brand / hero panel -->
+    <section class="auth-hero" aria-hidden="true">
+      <div class="auth-hero-glow"></div>
+      <div class="auth-hero-brand">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ec005d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+        MelodyFlow
+      </div>
+
+      <div class="auth-hero-copy">
+        <h2>Your music.<br>In flow.</h2>
+        <p>Stream, organise and manage everything you love in one beautifully simple place.</p>
+      </div>
+
+      <div class="eq" id="eq">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span>
+      </div>
+    </section>
+
+    <!-- Form panel -->
+    <section class="auth-panel">
+      <div class="auth-card" id="authCard">
+
+        <div class="auth-mobile-brand">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ec005d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+          MelodyFlow
+        </div>
+
+        <div class="auth-tabs" role="tablist" aria-label="Authentication">
+          <button type="button" class="auth-tab active" role="tab" id="tabLogin" aria-selected="true" aria-controls="loginForm">Sign in</button>
+          <button type="button" class="auth-tab" role="tab" id="tabSignup" aria-selected="false" aria-controls="signupForm">Create account</button>
+          <span class="auth-tab-indicator" id="tabIndicator"></span>
+        </div>
+
+        <!-- ================= SIGN IN ================= -->
+        <form id="loginForm" class="auth-form" novalidate autocomplete="on" role="tabpanel" aria-labelledby="tabLogin">
+          <h1 class="auth-title">Welcome back</h1>
+          <p class="auth-sub">Sign in to continue to MelodyFlow.</p>
+
+          <div class="auth-alert" id="loginAlert" role="alert" hidden></div>
+
+          <div class="field" data-field="email">
+            <input type="email" id="loginEmail" name="email" placeholder=" " autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" required>
+            <label for="loginEmail">Email</label>
+            <p class="field-error" id="loginEmailErr" aria-live="polite"></p>
+          </div>
+
+          <div class="field" data-field="password">
+            <input type="password" id="loginPassword" name="password" placeholder=" " autocomplete="current-password" required>
+            <label for="loginPassword">Password</label>
+            <button type="button" class="reveal" aria-label="Show password" aria-pressed="false" data-reveal="loginPassword">
+              <svg class="eye-on" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+              <svg class="eye-off" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"></path><line x1="1" y1="1" x2="23" y2="23"></line></svg>
+            </button>
+            <p class="field-error" id="loginPasswordErr" aria-live="polite"></p>
+          </div>
+
+          <label class="check">
+            <input type="checkbox" id="loginRemember">
+            <span class="check-box"></span>
+            <span>Keep me signed in</span>
+          </label>
+
+          <button type="submit" class="auth-submit" id="loginSubmit">
+            <span class="auth-submit-label">Sign in</span>
+            <span class="spinner" aria-hidden="true"></span>
+          </button>
+
+          <button type="button" class="auth-demo" id="fillDemo">Use demo account</button>
+        </form>
+
+        <!-- ================= SIGN UP ================= -->
+        <form id="signupForm" class="auth-form" novalidate autocomplete="on" role="tabpanel" aria-labelledby="tabSignup" hidden>
+          <h1 class="auth-title">Create your account</h1>
+          <p class="auth-sub">It takes less than a minute.</p>
+
+          <div class="auth-alert" id="signupAlert" role="alert" hidden></div>
+
+          <div class="field" data-field="name">
+            <input type="text" id="signupName" name="name" placeholder=" " autocomplete="name" required>
+            <label for="signupName">Full name</label>
+            <p class="field-error" id="signupNameErr" aria-live="polite"></p>
+          </div>
+
+          <div class="field" data-field="email">
+            <input type="email" id="signupEmail" name="email" placeholder=" " autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" required>
+            <label for="signupEmail">Email</label>
+            <p class="field-error" id="signupEmailErr" aria-live="polite"></p>
+          </div>
+
+          <div class="field" data-field="password">
+            <input type="password" id="signupPassword" name="password" placeholder=" " autocomplete="new-password" required>
+            <label for="signupPassword">Password</label>
+            <button type="button" class="reveal" aria-label="Show password" aria-pressed="false" data-reveal="signupPassword">
+              <svg class="eye-on" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+              <svg class="eye-off" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"></path><line x1="1" y1="1" x2="23" y2="23"></line></svg>
+            </button>
+            <div class="meter" id="meter" data-level="0" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <p class="meter-label" id="meterLabel" aria-live="polite">Use 8+ characters with upper, lower case and a number.</p>
+            <p class="field-error" id="signupPasswordErr" aria-live="polite"></p>
+          </div>
+
+          <div class="field" data-field="confirm">
+            <input type="password" id="signupConfirm" name="confirm" placeholder=" " autocomplete="new-password" required>
+            <label for="signupConfirm">Confirm password</label>
+            <p class="field-error" id="signupConfirmErr" aria-live="polite"></p>
+          </div>
+
+          <label class="check">
+            <input type="checkbox" id="signupRemember">
+            <span class="check-box"></span>
+            <span>Keep me signed in</span>
+          </label>
+
+          <button type="submit" class="auth-submit" id="signupSubmit">
+            <span class="auth-submit-label">Create account</span>
+            <span class="spinner" aria-hidden="true"></span>
+          </button>
+        </form>
+
+        <p class="auth-foot">Demo build — accounts are stored only in this browser.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/login.js"></script>
+</body>
+</html>

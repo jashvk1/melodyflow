@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+    <defs>
+      <linearGradient id="jazzGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#0a0907"/>
+        <stop offset="60%" stop-color="#2d1b09"/>
+        <stop offset="100%" stop-color="#120c08"/>
+      </linearGradient>
+    </defs>
+    <rect width="400" height="300" fill="url(#jazzGrad)"/>
+    <!-- Warm amber glow -->
+    <circle cx="240" cy="140" r="100" fill="#f59e0b" opacity="0.25"/>
+    <!-- Saxophone silhouette stylized -->
+    <path d="M220,70 C240,70 250,90 250,110 L250,180 C250,220 200,240 180,210 C165,190 170,160 190,150 L200,160 C185,170 185,190 195,200 C210,215 235,205 235,175 L235,110 C235,95 230,85 215,85 Z" fill="#d97706"/>
+  </svg>

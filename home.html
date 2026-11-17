@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MelodyFlow — Welcome Back</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/auth.js"></script>
+</head>
+<body>
+  <div class="app-container">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div>
+        <div class="brand-section">
+          <div class="brand-logo">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ec005d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+            MelodyFlow
+          </div>
+          <div class="brand-subtitle">Music & Management</div>
+        </div>
+
+        <ul class="nav-menu">
+          <li class="nav-item active">
+            <a href="home.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+              Home
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="discover.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+              Discover
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="library.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+              Library
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="overview.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+              Dashboard
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="dashboard.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+              Analytics
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="sidebar-footer">
+        <button class="btn-upgrade-plan" data-action="upgrade">Upgrade Plan</button>
+        <ul class="footer-nav">
+          <li class="nav-item">
+            <a href="settings.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+              Settings
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#" data-action="logout">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+              Logout
+            </a>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <!-- Top header search bar & profile -->
+      <div class="top-nav-bar">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <button id="mobileMenuToggle" class="mobile-nav-toggle" aria-label="Toggle Menu">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+          <div class="header-search-box" style="width: 420px;">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <input type="text" placeholder="Search..." aria-label="Search" onkeydown="if(event.key==='Enter') window.location.href='search.html'">
+          </div>
+        </div>
+
+        <div class="header-user-actions">
+          <button class="icon-btn" title="Notifications">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+          </button>
+          <a href="settings.html" class="icon-btn" title="Settings">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+          </a>
+          <div class="user-avatar-small" title="Jash">
+            <span>J</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Welcome Back -->
+      <h1 class="page-title" style="margin-bottom: 24px;">Welcome Back</h1>
+
+      <!-- Quick Picks -->
+      <section>
+        <h2 class="section-block-title">Quick Picks</h2>
+        <div class="cards-grid-4">
+          <!-- Card 1 -->
+          <div class="album-card" onclick="window.MelodyPlayer.playTrack(0)">
+            <div class="album-art-wrap">
+              <img src="assets/images/midnight_rain.svg" alt="Midnight Rain">
+            </div>
+            <div class="album-card-title">Midnight Rain</div>
+            <div class="album-card-artist">The Night Owls</div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="album-card" onclick="window.MelodyPlayer.playTrack(1)">
+            <div class="album-art-wrap">
+              <img src="assets/images/synthetic_beats.svg" alt="Synthetic Beats">
+            </div>
+            <div class="album-card-title">Synthetic Beats</div>
+            <div class="album-card-artist">Neon Genesis</div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="album-card" onclick="window.MelodyPlayer.playTrack(2)">
+            <div class="album-art-wrap">
+              <img src="assets/images/classical_focus.svg" alt="Classical Focus">
+            </div>
+            <div class="album-card-title">Classical Focus</div>
+            <div class="album-card-artist">Maestro Classics</div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="album-card" onclick="window.MelodyPlayer.playTrack(3)">
+            <div class="album-art-wrap">
+              <img src="assets/images/indie_anthems.svg" alt="Indie Anthems">
+            </div>
+            <div class="album-card-title">Indie Anthems</div>
+            <div class="album-card-artist">Various Artists</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recently Played -->
+      <section>
+        <h2 class="section-block-title">Recently Played</h2>
+        <div class="track-list-vertical">
+          <div class="track-row-compact" onclick="window.MelodyPlayer.playTrack(0)">
+            <div class="track-row-left">
+              <img src="assets/images/midnight_rain.svg" alt="Midnight Rain" class="track-thumb">
+              <div>
+                <div class="track-meta-title">Midnight Rain</div>
+                <div class="track-meta-artist">The Night Owls</div>
+              </div>
+            </div>
+            <div class="track-row-right">
+              <span>3:42</span>
+              <button class="track-action-btn active-heart" title="Liked">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg>
+              </button>
+              <button class="track-action-btn" title="Options">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle><circle cx="5" cy="12" r="1"></circle></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="track-row-compact" onclick="window.MelodyPlayer.playTrack(4)">
+            <div class="track-row-left">
+              <img src="assets/images/electronic.svg" alt="Neon Lights" class="track-thumb">
+              <div>
+                <div class="track-meta-title">Neon Lights</div>
+                <div class="track-meta-artist">Synthwave Collective</div>
+              </div>
+            </div>
+            <div class="track-row-right">
+              <span>4:15</span>
+              <button class="track-action-btn active-heart" title="Liked">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg>
+              </button>
+              <button class="track-action-btn" title="Options">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle><circle cx="5" cy="12" r="1"></circle></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Persistent Bottom Music Player -->
+    <div class="bottom-player">
+      <div class="player-left">
+        <img id="playerTrackCover" src="assets/images/midnight_rain.svg" alt="Album Art" class="player-cover">
+        <div class="player-track-info">
+          <div id="playerTrackTitle" class="player-track-title">Midnight Rain</div>
+          <div id="playerTrackArtist" class="player-track-artist">The Night Owls</div>
+        </div>
+        <button class="track-action-btn active-heart" title="Favorite">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg>
+        </button>
+      </div>
+
+      <div class="player-center">
+        <div class="player-controls-buttons">
+          <button class="player-btn" title="Shuffle"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="20" x2="21" y2="3"></line><polyline points="21 16 21 21 16 21"></polyline><line x1="15" y1="15" x2="21" y2="21"></line><line x1="4" y1="4" x2="9" y2="9"></line></svg></button>
+          <button id="playerPrevBtn" class="player-btn" title="Previous"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="19 20 9 12 19 4 19 20"></polygon><line x1="5" y1="19" x2="5" y2="5" stroke="currentColor" stroke-width="2.5"></line></svg></button>
+          <button id="playerPlayBtn" class="player-btn-play" title="Play/Pause"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></button>
+          <button id="playerNextBtn" class="player-btn" title="Next"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" y1="5" x2="19" y2="19" stroke="currentColor" stroke-width="2.5"></line></svg></button>
+          <button class="player-btn" title="Repeat"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg></button>
+        </div>
+        <div class="player-progress-bar-wrap">
+          <span id="playerCurrentTime" class="time-display">1:23</span>
+          <div id="playerScrubberTrack" class="scrubber-track">
+            <div id="playerScrubberFill" class="scrubber-fill"></div>
+            <div id="playerScrubberThumb" class="scrubber-thumb"></div>
+          </div>
+          <span id="playerDuration" class="time-display right">3:42</span>
+        </div>
+      </div>
+
+      <div class="player-right">
+        <button class="player-btn" title="Queue"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg></button>
+        <button class="player-btn" title="Device"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg></button>
+        <button class="player-btn" title="Volume"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button>
+        <div id="playerVolumeTrack" class="volume-slider-wrap">
+          <div id="volumeFill" class="volume-fill"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+  <script src="js/player.js"></script>
+</body>
+</html>
